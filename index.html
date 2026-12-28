@@ -61,6 +61,12 @@
   .meta { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; position: relative; }
   .pill { border: 1px solid var(--line); background: rgba(255,255,255,.03); color: var(--muted); padding: 6px 14px; border-radius: 999px; font-size: 14px; }
 
+  /* ---------- teaser ---------- */
+  #teaser { padding-top: 48px; }
+  .teaser-frame { position: relative; border: 1px solid var(--line2); border-radius: 22px; overflow: hidden; background: #000;
+                  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(245,146,60,.08); }
+  .teaser-frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
+
   /* ---------- sections ---------- */
   section { padding: 64px 0 24px; scroll-margin-top: 60px; }
   .sec-kicker { color: var(--green); font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
@@ -244,12 +250,13 @@
 </style>
 </head>
 <body>
-<a class="skip" href="#physicsiq">Skip to videos</a>
+<a class="skip" href="#teaser">Skip to the teaser video</a>
 
 <nav class="top" aria-label="Sections">
   <div class="wrap">
     <span class="brand"><i aria-hidden="true"></i>Physical Registry</span>
     <ul>
+      <li><a href="#teaser">Teaser</a></li>
       <li><a href="#physicsiq">Videos</a></li>
       <li><a href="#overview">Overview</a></li>
       <li><a href="#method">Method</a></li>
@@ -302,6 +309,17 @@
 </header>
 
 <main>
+<section id="teaser">
+  <div class="wrap">
+    <div class="sec-kicker">Teaser</div>
+    <h2>The paper in two minutes</h2>
+    <div class="teaser-frame">
+      <video src="assets/teaser/teaser.mp4" poster="assets/teaser/teaser_poster.jpg" controls muted playsinline preload="metadata"
+             aria-label="Teaser video: method, Physical Registry Selector, Physics-IQ results, motion transfer and other domains"></video>
+    </div>
+  </div>
+</section>
+
 <section id="physicsiq">
   <div class="wrap">
     <div class="sec-kicker">Physics-IQ · one scenario per category</div>
