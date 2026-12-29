@@ -74,12 +74,14 @@ Watch or star the repository to be notified when the code is released.
 | Variant | Mechanism | Registry | Alignment | Readout | I2V | V2V |
 |:--|:--|:-:|:-:|:-:|:-:|:-:|
 | Vanilla fine-tuning | &ndash; | &#10007; | &#10007; | &#10007; | 41.3 | 46.4 |
-| REPA | Feature alignment | &#10007; | &#10003; | &#10007; | 41.8 | 46.9 |
-| Cross-attention | External context | &#10007; | &#10007; | &#10007; | 43.1 | 49.2 |
-| AdaLN | Feature modulation | &#10007; | &#10007; | &#10007; | 45.1 | 48.3 |
-| Joint generation | Joint denoising | &#10007; | &#10003; | &#10007; | 45.1 | 48.0 |
-| Registry only | Dedicated predictive state | &#10003; | &#10007; | &#10003; | 45.0 | 50.3 |
-| **Physical Registry** | Dedicated predictive state | &#10003; | &#10003; | &#10003; | **51.2** | **55.1** |
+| REPA | Feature alignment | &#10007; | &#10003; | &#10007; | 41.8 <sub>(+0.5)</sub> | 46.9 <sub>(+0.5)</sub> |
+| Cross-attention | External context | &#10007; | &#10007; | &#10007; | 43.1 <sub>(+1.8)</sub> | 49.2 <sub>(+2.8)</sub> |
+| AdaLN | Feature modulation | &#10007; | &#10007; | &#10007; | 45.1 <sub>(+3.8)</sub> | 48.3 <sub>(+1.9)</sub> |
+| Joint generation | Joint denoising | &#10007; | &#10003; | &#10007; | 45.1 <sub>(+3.8)</sub> | 48.0 <sub>(+1.6)</sub> |
+| Registry only | Dedicated predictive state | &#10003; | &#10007; | &#10003; | 45.0 <sub>(+3.7)</sub> | 50.3 <sub>(+3.9)</sub> |
+| **Physical Registry (ours)** | **Dedicated predictive state** | **&#10003;** | **&#10003;** | **&#10003;** | **51.2 (+9.9)** | **55.1 (+8.7)** |
+
+Gains in brackets are over vanilla fine-tuning. **The full Physical Registry gains +9.9 (I2V) and +8.7 (V2V), more than twice the next-best variant**: a dedicated registry helps on its own, and future supervision on the registry gives the largest gain.
 
 ## Physical Registry Selector (PRS)
 
@@ -115,7 +117,7 @@ Each row is one backbone. The first score column is the backbone alone; the two 
 | Cosmos v2.5 2B | 30.65 | 33.71 <sub>(+3.06)</sub> | **39.08** <sub>(+8.43)</sub> |
 | WAN 2.2 I2V-A14B | 32.2* | 38.44 <sub>(+6.24)</sub> | **40.58** <sub>(+8.38)</sub> |
 | WAN 2.2 TI2V-5B | 27.7* | 29.24 <sub>(+1.54)</sub> | **32.03** <sub>(+4.33)</sub> |
-| <sub>*Reference, no registry:* Cosmos 3 Super 64B&dagger;</sub> | <sub>42.7*</sub> | | |
+| *Reference, no registry:* Cosmos 3 Super 64B&dagger; | 42.7* | | |
 
 **Video-to-video (V2V)**
 
@@ -124,7 +126,7 @@ Each row is one backbone. The first score column is the backbone alone; the two 
 | Cosmos 3 Nano 16B | 38.78 | 45.12 <sub>(+6.34)</sub> | **46.78** <sub>(+8.00)</sub> |
 | Cosmos 3 Nano 16B&dagger; | 46.45 | 49.54 <sub>(+3.09)</sub> | **52.06** <sub>(+5.61)</sub> |
 | Cosmos v2.5 2B | 37.40 | 42.33 <sub>(+4.93)</sub> | **47.67** <sub>(+10.27)</sub> |
-| <sub>*Reference, no registry:* Cosmos 3 Super 64B&dagger;</sub> | <sub>48.02</sub> | | |
+| *Reference, no registry:* Cosmos 3 Super 64B&dagger; | 48.02 | | |
 
 With the Physical Registry and PRS, Cosmos 3 Nano 16B&dagger; (45.81 I2V, 52.06 V2V) scores above the 4&times; larger Cosmos 3 Super 64B&dagger; (42.7, 48.02).
 
