@@ -104,16 +104,31 @@ The Physical Registry lifts Physics-IQ Verified (physical plausibility) on all 4
 
 <p align="center"><img src="assets/figures/piq.jpg" width="100%" alt="Physics-IQ Verified results"></p>
 
-| Backbone | I2V Plain | I2V + PR | I2V + PRS | V2V Plain | V2V + PR | V2V + PRS |
-|:--|:-:|:-:|:-:|:-:|:-:|:-:|
-| Cosmos 3 Nano 16B | 30.18 | 36.01 | **40.27** | 38.78 | 45.12 | **46.78** |
-| Cosmos 3 Nano 16B&dagger; | 37.3* | 43.56 | **45.81** | 46.45 | 49.54 | **52.06** |
-| Cosmos v2.5 2B | 30.65 | 33.71 | **39.08** | 37.40 | 42.33 | **47.67** |
-| WAN 2.2 I2V-A14B | 32.2* | 38.44 | **40.58** | &ndash; | &ndash; | &ndash; |
-| WAN 2.2 TI2V-5B | 27.7* | 29.24 | **32.03** | &ndash; | &ndash; | &ndash; |
-| *Reference:* Cosmos 3 Super 64B&dagger; | 42.7* | | | 48.02 | | |
+Each row is one backbone. The first score column is the backbone alone; the two **Ours** columns add the Physical Registry (PR), then the Physical Registry Selector (PRS) on top of it. Gains over the backbone are shown in brackets.
 
-<sub>&dagger; LLM-expanded prompt. Plain = mean over 10 candidates, or the published number (*). PR = Physical Registry, PRS = Physical Registry Selector.</sub>
+**Image-to-video (I2V)**
+
+| Backbone | Backbone alone | **Ours**: + PR | **Ours**: + PR + PRS |
+|:--|:-:|:-:|:-:|
+| Cosmos 3 Nano 16B | 30.18 | 36.01 <sub>(+5.83)</sub> | **40.27** <sub>(+10.09)</sub> |
+| Cosmos 3 Nano 16B&dagger; | 37.3* | 43.56 <sub>(+6.26)</sub> | **45.81** <sub>(+8.51)</sub> |
+| Cosmos v2.5 2B | 30.65 | 33.71 <sub>(+3.06)</sub> | **39.08** <sub>(+8.43)</sub> |
+| WAN 2.2 I2V-A14B | 32.2* | 38.44 <sub>(+6.24)</sub> | **40.58** <sub>(+8.38)</sub> |
+| WAN 2.2 TI2V-5B | 27.7* | 29.24 <sub>(+1.54)</sub> | **32.03** <sub>(+4.33)</sub> |
+| <sub>*Reference, no registry:* Cosmos 3 Super 64B&dagger;</sub> | <sub>42.7*</sub> | | |
+
+**Video-to-video (V2V)**
+
+| Backbone | Backbone alone | **Ours**: + PR | **Ours**: + PR + PRS |
+|:--|:-:|:-:|:-:|
+| Cosmos 3 Nano 16B | 38.78 | 45.12 <sub>(+6.34)</sub> | **46.78** <sub>(+8.00)</sub> |
+| Cosmos 3 Nano 16B&dagger; | 46.45 | 49.54 <sub>(+3.09)</sub> | **52.06** <sub>(+5.61)</sub> |
+| Cosmos v2.5 2B | 37.40 | 42.33 <sub>(+4.93)</sub> | **47.67** <sub>(+10.27)</sub> |
+| <sub>*Reference, no registry:* Cosmos 3 Super 64B&dagger;</sub> | <sub>48.02</sub> | | |
+
+With the Physical Registry and PRS, Cosmos 3 Nano 16B&dagger; (45.81 I2V, 52.06 V2V) scores above the 4&times; larger Cosmos 3 Super 64B&dagger; (42.7, 48.02).
+
+<sub>&dagger; LLM-expanded prompt. Backbone alone = mean over 10 candidates, or the published number (*). PR = Physical Registry, PRS = Physical Registry Selector.</sub>
 
 ### WorldModelBench
 
