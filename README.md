@@ -15,7 +15,7 @@
 <a href="https://huggingface.co/GrainSack"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-weights%20coming%20soon-ffd21e" alt="Hugging Face"></a>
 
 <a href="https://grainsack.github.io/physical-registry/#teaser"><img src="assets/gifs/teaser_title.gif" width="88%" alt="Teaser preview"></a>
-<br><sub>&#9654; <a href="https://grainsack.github.io/physical-registry/#teaser">Watch the 2-minute teaser</a> &nbsp;&middot;&nbsp; <a href="assets/teaser.mp4">download (mp4, 720p)</a></sub>
+<br><sub>&#9654; <a href="https://grainsack.github.io/physical-registry/#teaser">Watch the 2-minute teaser</a></sub>
 
 </div>
 
