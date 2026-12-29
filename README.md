@@ -33,7 +33,6 @@ The code and model weights are not public yet. This repository will host the off
 - [x] Paper on [arXiv](https://arxiv.org/abs/2610.16365)
 - [x] Project page and teaser video
 - [ ] Inference code, including the Physical Registry Selector (PRS)
-- [ ] Training code
 - [ ] Model weights on Hugging Face
 
 Watch or star the repository to be notified when the code is released.
